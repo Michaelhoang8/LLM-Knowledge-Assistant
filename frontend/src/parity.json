@@ -1,0 +1,526 @@
+[
+ {
+  "q": "How many hours of sick leave can I borrow before I've earned it?",
+  "ids": [
+   "c0",
+   "c185",
+   "c23",
+   "c301",
+   "c59"
+  ],
+  "covered": true
+ },
+ {
+  "q": "How much job-protected unpaid time off can I take to care for a seriously ill parent?",
+  "ids": [
+   "c3",
+   "c60",
+   "c447",
+   "c475",
+   "c42"
+  ],
+  "covered": true
+ },
+ {
+  "q": "Can I give some of my vacation hours to a coworker with a medical emergency?",
+  "ids": [
+   "c2",
+   "c28",
+   "c183",
+   "c123",
+   "c959"
+  ],
+  "covered": true
+ },
+ {
+  "q": "How many weeks of paid time off do I get after adopting a child?",
+  "ids": [
+   "c57",
+   "c749",
+   "c30",
+   "c3",
+   "c283"
+  ],
+  "covered": true
+ },
+ {
+  "q": "What happens to vacation hours I don't use by the end of the year?",
+  "ids": [
+   "c21",
+   "c269",
+   "c47",
+   "c304",
+   "c0"
+  ],
+  "covered": true
+ },
+ {
+  "q": "Do I get paid extra for working beyond my normal hours?",
+  "ids": [
+   "c48",
+   "c757",
+   "c619",
+   "c65",
+   "c302"
+  ],
+  "covered": true
+ },
+ {
+  "q": "What should I do before taking a day off work?",
+  "ids": [
+   "c752",
+   "c475",
+   "c230",
+   "c698",
+   "c302"
+  ],
+  "covered": true
+ },
+ {
+  "q": "How do I get a government credit card to pay for hotels on a work trip?",
+  "ids": [
+   "c66",
+   "c134",
+   "c95",
+   "c84",
+   "c753"
+  ],
+  "covered": true
+ },
+ {
+  "q": "Which receipts do I need to keep while travelling for work?",
+  "ids": [
+   "c100",
+   "c344",
+   "c179",
+   "c163",
+   "c69"
+  ],
+  "covered": true
+ },
+ {
+  "q": "How do I get paid back for money I spent on a work trip?",
+  "ids": [
+   "c164",
+   "c101",
+   "c58",
+   "c332",
+   "c310"
+  ],
+  "covered": true
+ },
+ {
+  "q": "My flight was changed at the airport, what do I need to update?",
+  "ids": [
+   "c114",
+   "c929",
+   "c614",
+   "c341",
+   "c834"
+  ],
+  "covered": true
+ },
+ {
+  "q": "I have to travel urgently late at night and my trip is not approved yet",
+  "ids": [
+   "c156",
+   "c111",
+   "c112",
+   "c120",
+   "c343"
+  ],
+  "covered": true
+ },
+ {
+  "q": "I'm going on a personal vacation abroad, who do I need to notify?",
+  "ids": [
+   "c13",
+   "c33",
+   "c704",
+   "c669",
+   "c140"
+  ],
+  "covered": true
+ },
+ {
+  "q": "I'm relocating to another state, what do I need to update?",
+  "ids": [
+   "c86",
+   "c843",
+   "c206",
+   "c388",
+   "c195"
+  ],
+  "covered": true
+ },
+ {
+  "q": "How do I resign and what do I have to give back?",
+  "ids": [
+   "c239",
+   "c800",
+   "c744",
+   "c682",
+   "c309"
+  ],
+  "covered": true
+ },
+ {
+  "q": "My term appointment is ending soon, can it be renewed?",
+  "ids": [
+   "c269",
+   "c216",
+   "c814",
+   "c228",
+   "c621"
+  ],
+  "covered": true
+ },
+ {
+  "q": "How is a government resume different from a normal one?",
+  "ids": [
+   "c251",
+   "c725",
+   "c243",
+   "c553",
+   "c513"
+  ],
+  "covered": true
+ },
+ {
+  "q": "What is the difference between competitive service and direct hire?",
+  "ids": [
+   "c212",
+   "c249",
+   "c222",
+   "c550",
+   "c387"
+  ],
+  "covered": true
+ },
+ {
+  "q": "How do I move up to a higher grade?",
+  "ids": [
+   "c90",
+   "c248",
+   "c296",
+   "c209",
+   "c567"
+  ],
+  "covered": true
+ },
+ {
+  "q": "Can I do a temporary assignment at another agency and come back?",
+  "ids": [
+   "c195",
+   "c513",
+   "c206",
+   "c190",
+   "c545"
+  ],
+  "covered": true
+ },
+ {
+  "q": "When do new employees have to sign up for health insurance?",
+  "ids": [
+   "c298",
+   "c320",
+   "c700",
+   "c630",
+   "c960"
+  ],
+  "covered": true
+ },
+ {
+  "q": "What laptop and phone does the agency give new staff?",
+  "ids": [
+   "c377",
+   "c849",
+   "c695",
+   "c713",
+   "c905"
+  ],
+  "covered": true
+ },
+ {
+  "q": "How do I change my network login password?",
+  "ids": [
+   "c400",
+   "c847",
+   "c948",
+   "c419",
+   "c316"
+  ],
+  "covered": true
+ },
+ {
+  "q": "What card gets me into federal buildings, and what is its PIN for?",
+  "ids": [
+   "c945",
+   "c621",
+   "c419",
+   "c693",
+   "c98"
+  ],
+  "covered": true
+ },
+ {
+  "q": "How should I give critical feedback without wrapping it in compliments?",
+  "ids": [
+   "c679",
+   "c682",
+   "c666",
+   "c433",
+   "c655"
+  ],
+  "covered": true
+ },
+ {
+  "q": "I gave someone feedback and nothing changed, what next?",
+  "ids": [
+   "c659",
+   "c679",
+   "c689",
+   "c666",
+   "c658"
+  ],
+  "covered": true
+ },
+ {
+  "q": "How do I ask for an adjustment at work because of a disability?",
+  "ids": [
+   "c393",
+   "c812",
+   "c466",
+   "c696",
+   "c451"
+  ],
+  "covered": true
+ },
+ {
+  "q": "Can I work four ten-hour days instead of five?",
+  "ids": [
+   "c752",
+   "c302",
+   "c50",
+   "c178",
+   "c36"
+  ],
+  "covered": true
+ },
+ {
+  "q": "Can the agency help pay for my bus and train commute?",
+  "ids": [
+   "c615",
+   "c929",
+   "c303",
+   "c834",
+   "c20"
+  ],
+  "covered": true
+ },
+ {
+  "q": "A landlord wants to confirm my job and salary, how do they do that?",
+  "ids": [
+   "c276",
+   "c514",
+   "c669",
+   "c253",
+   "c45"
+  ],
+  "covered": true
+ },
+ {
+  "q": "How do I plan my career growth goals with my supervisor?",
+  "ids": [
+   "c430",
+   "c538",
+   "c514",
+   "c480",
+   "c498"
+  ],
+  "covered": true
+ },
+ {
+  "q": "Where do I find the trainings I am required to complete?",
+  "ids": [
+   "c76",
+   "c539",
+   "c508",
+   "c281",
+   "c571"
+  ],
+  "covered": true
+ },
+ {
+  "q": "How do I get approval to go to a conference?",
+  "ids": [
+   "c504",
+   "c521",
+   "c125",
+   "c340",
+   "c153"
+  ],
+  "covered": true
+ },
+ {
+  "q": "As a new manager, how should I hand off work to my team?",
+  "ids": [
+   "c790",
+   "c150",
+   "c499",
+   "c780",
+   "c480"
+  ],
+  "covered": true
+ },
+ {
+  "q": "How should a new supervisor handle someone who is underperforming?",
+  "ids": [
+   "c430",
+   "c497",
+   "c481",
+   "c490",
+   "c471"
+  ],
+  "covered": true
+ },
+ {
+  "q": "What kind of information am I not allowed to share outside the team?",
+  "ids": [
+   "c868",
+   "c924",
+   "c428",
+   "c767",
+   "c157"
+  ],
+  "covered": true
+ },
+ {
+  "q": "How do I buy a software license I need for my job?",
+  "ids": [
+   "c872",
+   "c822",
+   "c324",
+   "c280",
+   "c329"
+  ],
+  "covered": true
+ },
+ {
+  "q": "Can my team invite an outside guest speaker?",
+  "ids": [
+   "c725",
+   "c843",
+   "c599",
+   "c948",
+   "c797"
+  ],
+  "covered": true
+ },
+ {
+  "q": "How do I get live captioning or a sign language interpreter for a meeting?",
+  "ids": [
+   "c711",
+   "c733",
+   "c339",
+   "c825",
+   "c267"
+  ],
+  "covered": true
+ },
+ {
+  "q": "How do I order business cards?",
+  "ids": [
+   "c809",
+   "c111",
+   "c113",
+   "c422",
+   "c390"
+  ],
+  "covered": true
+ },
+ {
+  "q": "How do I bake sourdough bread?",
+  "ids": [
+   "c670"
+  ],
+  "covered": false
+ },
+ {
+  "q": "What is the capital of Australia?",
+  "ids": [
+   "c961",
+   "c907",
+   "c838",
+   "c616",
+   "c764"
+  ],
+  "covered": false
+ },
+ {
+  "q": "How often should I change my car's oil?",
+  "ids": [
+   "c114",
+   "c145",
+   "c107",
+   "c285",
+   "c445"
+  ],
+  "covered": false
+ },
+ {
+  "q": "What is Apple's stock price today?",
+  "ids": [
+   "c656",
+   "c387",
+   "c676",
+   "c289",
+   "c130"
+  ],
+  "covered": false
+ },
+ {
+  "q": "Recommend a good science fiction novel",
+  "ids": [
+   "c655",
+   "c683",
+   "c615",
+   "c676",
+   "c810"
+  ],
+  "covered": false
+ },
+ {
+  "q": "How do I fix a leaking kitchen faucet?",
+  "ids": [
+   "c882",
+   "c856",
+   "c662",
+   "c919",
+   "c911"
+  ],
+  "covered": false
+ },
+ {
+  "q": "Who won the 2018 World Cup?",
+  "ids": [
+   "c956",
+   "c263",
+   "c473",
+   "c795",
+   "c761"
+  ],
+  "covered": false
+ },
+ {
+  "q": "How many legs does a spider have?",
+  "ids": [
+   "c106",
+   "c313",
+   "c938",
+   "c163",
+   "c317"
+  ],
+  "covered": false
+ }
+]

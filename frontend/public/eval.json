@@ -1,0 +1,228 @@
+{
+ "questions": 40,
+ "off_topic": 8,
+ "modes": {
+  "bm25": {
+   "hit1": 0.575,
+   "hit3": 0.75,
+   "hit5": 0.775,
+   "mrr": 0.676
+  },
+  "lsa": {
+   "hit1": 0.625,
+   "hit3": 0.75,
+   "hit5": 0.8,
+   "mrr": 0.703
+  },
+  "hybrid": {
+   "hit1": 0.625,
+   "hit3": 0.75,
+   "hit5": 0.825,
+   "mrr": 0.702
+  }
+ },
+ "answers_in_scope": 40,
+ "declined_off_topic": 8,
+ "rows": [
+  {
+   "q": "How many hours of sick leave can I borrow before I've earned it?",
+   "rank": 1,
+   "top": "Advanced sick leave"
+  },
+  {
+   "q": "How much job-protected unpaid time off can I take to care for a seriously ill parent?",
+   "rank": 1,
+   "top": "Family Medical Leave Act (FMLA)"
+  },
+  {
+   "q": "Can I give some of my vacation hours to a coworker with a medical emergency?",
+   "rank": 3,
+   "top": "Family Medical Leave Act (FMLA)"
+  },
+  {
+   "q": "How many weeks of paid time off do I get after adopting a child?",
+   "rank": 1,
+   "top": "Paid parental leave (PPL)"
+  },
+  {
+   "q": "What happens to vacation hours I don't use by the end of the year?",
+   "rank": 1,
+   "top": "Leave types"
+  },
+  {
+   "q": "Do I get paid extra for working beyond my normal hours?",
+   "rank": 1,
+   "top": "Compensation for working extra hours"
+  },
+  {
+   "q": "What should I do before taking a day off work?",
+   "rank": 9,
+   "top": "Work schedules"
+  },
+  {
+   "q": "How do I get a government credit card to pay for hotels on a work trip?",
+   "rank": 4,
+   "top": "Complete Concur profile"
+  },
+  {
+   "q": "Which receipts do I need to keep while travelling for work?",
+   "rank": 1,
+   "top": "What to consider while traveling"
+  },
+  {
+   "q": "How do I get paid back for money I spent on a work trip?",
+   "rank": null,
+   "top": "Frequently Asked Questions"
+  },
+  {
+   "q": "My flight was changed at the airport, what do I need to update?",
+   "rank": 1,
+   "top": "Appendix A - Amended authorizations"
+  },
+  {
+   "q": "I have to travel urgently late at night and my trip is not approved yet",
+   "rank": 7,
+   "top": "Frequently Asked Questions"
+  },
+  {
+   "q": "I'm going on a personal vacation abroad, who do I need to notify?",
+   "rank": null,
+   "top": "Going out of office"
+  },
+  {
+   "q": "I'm relocating to another state, what do I need to update?",
+   "rank": 1,
+   "top": "Moving and changing your address"
+  },
+  {
+   "q": "How do I resign and what do I have to give back?",
+   "rank": 1,
+   "top": "Leaving TTS & Offboarding"
+  },
+  {
+   "q": "My term appointment is ending soon, can it be renewed?",
+   "rank": 1,
+   "top": "Term extensions"
+  },
+  {
+   "q": "How is a government resume different from a normal one?",
+   "rank": 1,
+   "top": "Writing a federal government resume"
+  },
+  {
+   "q": "What is the difference between competitive service and direct hire?",
+   "rank": 1,
+   "top": "Hiring Authorities"
+  },
+  {
+   "q": "How do I move up to a higher grade?",
+   "rank": 2,
+   "top": "Moving and changing your address"
+  },
+  {
+   "q": "Can I do a temporary assignment at another agency and come back?",
+   "rank": 1,
+   "top": "Details with Other Agencies"
+  },
+  {
+   "q": "When do new employees have to sign up for health insurance?",
+   "rank": 1,
+   "top": "Benefits"
+  },
+  {
+   "q": "What laptop and phone does the agency give new staff?",
+   "rank": 1,
+   "top": "Equipment"
+  },
+  {
+   "q": "How do I change my network login password?",
+   "rank": 1,
+   "top": "Logging in & Networks"
+  },
+  {
+   "q": "What card gets me into federal buildings, and what is its PIN for?",
+   "rank": 3,
+   "top": "Washington, D.C."
+  },
+  {
+   "q": "How should I give critical feedback without wrapping it in compliments?",
+   "rank": 1,
+   "top": "Feedback principles"
+  },
+  {
+   "q": "I gave someone feedback and nothing changed, what next?",
+   "rank": 1,
+   "top": "Following up and escalation"
+  },
+  {
+   "q": "How do I ask for an adjustment at work because of a disability?",
+   "rank": 2,
+   "top": "Equipment"
+  },
+  {
+   "q": "Can I work four ten-hour days instead of five?",
+   "rank": 1,
+   "top": "Work schedules"
+  },
+  {
+   "q": "Can the agency help pay for my bus and train commute?",
+   "rank": null,
+   "top": "Chicago"
+  },
+  {
+   "q": "A landlord wants to confirm my job and salary, how do they do that?",
+   "rank": null,
+   "top": "TTSJobs"
+  },
+  {
+   "q": "How do I plan my career growth goals with my supervisor?",
+   "rank": 2,
+   "top": "Play 1 - Understand the power differential when becoming a supervisor"
+  },
+  {
+   "q": "Where do I find the trainings I am required to complete?",
+   "rank": 5,
+   "top": "Get access to Concur"
+  },
+  {
+   "q": "How do I get approval to go to a conference?",
+   "rank": 1,
+   "top": "Conferences, events, and training"
+  },
+  {
+   "q": "As a new manager, how should I hand off work to my team?",
+   "rank": 5,
+   "top": "Inclusive Behaviors"
+  },
+  {
+   "q": "How should a new supervisor handle someone who is underperforming?",
+   "rank": null,
+   "top": "Play 1 - Understand the power differential when becoming a supervisor"
+  },
+  {
+   "q": "What kind of information am I not allowed to share outside the team?",
+   "rank": 1,
+   "top": "Sensitive information"
+  },
+  {
+   "q": "How do I buy a software license I need for my job?",
+   "rank": 1,
+   "top": "Software Under $10,000"
+  },
+  {
+   "q": "Can my team invite an outside guest speaker?",
+   "rank": 1,
+   "top": "Guidance on hosting non-government speakers"
+  },
+  {
+   "q": "How do I get live captioning or a sign language interpreter for a meeting?",
+   "rank": 1,
+   "top": "Resources for Deaf and Hard of Hearing individuals in TTS"
+  },
+  {
+   "q": "How do I order business cards?",
+   "rank": 1,
+   "top": "Purchase requests"
+  }
+ ]
+}
