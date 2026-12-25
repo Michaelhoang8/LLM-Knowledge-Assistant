@@ -1,0 +1,5 @@
+*.woff2 binary
+*.webp binary
+*OFL.txt -text -whitespace
+frontend/public/tide.html linguist-generated
+frontend/public/index.json linguist-generated

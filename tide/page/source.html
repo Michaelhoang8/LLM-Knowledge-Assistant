@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How long does a sentence last?</title>
+<meta name="description" content="Ten years of a staff handbook, every sentence as a sandcastle, and what the tide takes first.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%23ef3e36' d='M5 9h22l-4 20H9z'/><path fill='none' stroke='%230a3f52' stroke-width='3' d='M6 10c2-11 18-11 20 0'/></svg>">
+<style>
+@font-face{font-family:Londrina;font-weight:900;src:url(data:font/woff2;base64,@@BLACK@@) format("woff2")}
+@font-face{font-family:Viet;font-weight:400;src:url(data:font/woff2;base64,@@TEXT@@) format("woff2")}
+@font-face{font-family:Viet;font-weight:700;src:url(data:font/woff2;base64,@@BOLD@@) format("woff2")}
+:root{--sand:#f8dd96;--dune:#e9bf66;--wet:#c9964a;--ink:#0a3f52;--sea:#19b3b5;--deep:#0a7f92;--red:#ef3e36;--foam:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sand);color:var(--ink);font:400 17px/1.6 Viet,sans-serif}
+.in{max-width:1120px;margin:0 auto;padding:0 22px}
+nav{padding:18px 0;font-weight:700}
+nav a,a{color:inherit}
+h1,h2,h3{font-family:Londrina,sans-serif;font-weight:900;line-height:.95;margin:0;text-wrap:balance}
+h1{font-size:clamp(54px,9vw,116px);max-width:16ch}
+h2{font-size:clamp(38px,5vw,62px)}
+h3{font-size:28px;line-height:1.05}
+p{max-width:62ch;margin:14px 0 0}
+.sky{background:#a5e3ee;padding-bottom:34px}
+.beach{background:linear-gradient(#a5e3ee 0 30px,var(--sand) 30px);overflow:hidden}
+canvas{display:block;width:100%}
+.pull{background:var(--deep);color:#fff;padding:10px 0 34px}
+.pull .in{display:grid;grid-template-columns:auto 1fr;gap:6px 34px;align-items:center}
+.pull output{font:900 clamp(40px,6vw,72px)/1 Londrina;min-width:6.2ch}
+.pull label{display:block;font-weight:700}
+input[type=range]{appearance:none;width:100%;height:52px;margin:0;background:none;cursor:grab}
+input[type=range]::-webkit-slider-runnable-track{height:12px;border-radius:9px;background:#fff}
+input[type=range]::-moz-range-track{height:12px;border-radius:9px;background:#fff}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:44px;height:46px;margin-top:-17px;border:0;background:no-repeat center/contain url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 46'><path fill='%23ef3e36' stroke='%230a3f52' stroke-width='3' d='M5 15h34l-6 28H11z'/><path fill='none' stroke='%230a3f52' stroke-width='3.5' d='M7 15C9-1 35-1 37 15'/></svg>")}
+input[type=range]::-moz-range-thumb{width:40px;height:40px;border:3px solid var(--ink);border-radius:8px 8px 14px 14px;background:var(--red)}
+:focus-visible{outline:4px solid var(--red);outline-offset:3px}
+section{padding:74px 0 0}
+.write{display:grid;grid-template-columns:1fr 1.15fr;gap:20px 44px;margin-top:26px;align-items:start}
+textarea{width:100%;min-height:280px;padding:20px;border:3px solid var(--ink);border-radius:4px;background:#fff;color:inherit;font:inherit;resize:vertical}
+.rows{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.rows li{display:grid;grid-template-columns:92px 1fr;gap:16px;align-items:end;padding:8px 0;border-bottom:3px solid var(--dune)}
+.rows canvas{width:92px;height:60px}
+.rows b{display:block}
+mark{background:var(--red);color:#fff;padding:0 .25em;border-radius:3px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 8px}
+button{font:900 22px/1 Londrina;color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:4px;padding:11px 16px 10px;cursor:pointer}
+button[aria-pressed=true]{background:var(--red);color:#fff}
+.lines{list-style:none;margin:0;padding:0}
+.lines li{display:grid;grid-template-columns:150px 1fr;gap:4px 24px;padding:14px 0;border-bottom:3px solid var(--dune)}
+.lines strong{font:900 26px/1.1 Londrina}
+.lines small{display:block;font-size:15px}
+.bars{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;align-items:end;margin-top:30px;max-width:860px}
+.bars div{display:flex;flex-direction:column;justify-content:flex-end}
+.bars b{font:900 clamp(30px,5vw,54px)/1 Londrina}
+.bars i{display:block;background:var(--wet);border-radius:50% 50% 0 0/26px 26px 0 0;margin-top:8px}
+.bars span{min-height:5.6em;border-top:4px solid var(--ink);padding-top:8px;font-size:16px;line-height:1.35}
+pre{background:var(--ink);color:#fff;padding:18px 20px;overflow:auto;font-size:15px;border-radius:4px}
+.end{margin-top:80px;background:var(--dune);padding:44px 0 60px}
+.end ul{padding-left:20px;margin:14px 0 0;max-width:72ch}.end li{margin:8px 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:760px){.write,.pull .in{grid-template-columns:1fr}.lines li{grid-template-columns:1fr}section{padding-top:54px}}
+</style>
+</head>
+<body>
+<header class="sky"><div class="in">
+  <nav><a href="./">Back to Handbook Desk</a></nav>
+  <h1>How long does a sentence last?</h1>
+  <p>I followed all @@ALL@@ sentences that were ever in one staff handbook, for ten years. Each sandcastle is one kind of sentence. Pull the bucket along and see what the tide takes first.</p>
+</div></header>
+<div class="beach"><canvas id="beach" role="img" aria-label="Nine sandcastles, one for each kind of sentence, wearing away as the months go by"></canvas></div>
+<div class="pull"><div class="in">
+  <output id="when" for="months">New</output>
+  <div><label for="months">How long ago it was written</label><input type="range" id="months" min="0" max="60" step="1" value="0"></div>
+</div></div>
+<div class="sr" id="read"></div>
+
+<main class="in">
+<section>
+  <h2>Try it on your own writing</h2>
+  <p>Paste something you wrote for other people to read. It stays on your computer.</p>
+  <div class="write">
+    <div><label class="sr" for="mine">Your writing</label><textarea id="mine" spellcheck="false"></textarea></div>
+    <ul class="rows" id="rows" aria-live="polite"></ul>
+  </div>
+</section>
+
+<section>
+  <h2>The lines I’d read first</h2>
+  <p>@@CHECK@@ lines in the handbook have been there longer than most lines like them ever are. Some are fine, since history doesn’t change. Some aren’t.</p>
+  <div class="tabs" id="tabs"></div>
+  <ul class="lines" id="lines"></ul>
+</section>
+
+<section>
+  <h2>I thought old pages would be the bad ones</h2>
+  <p>So I stood at the start of six different years and split the lines by how long their page had been left alone. Then I looked at how many got changed in the next two years.</p>
+  <div class="bars" id="bars"></div>
+  <p>It’s the other way round. Pages somebody just touched get touched again, and pages nobody touches stay that way. That doesn’t mean they’re right. It means nobody’s looking.</p>
+</section>
+
+<section>
+  <h2>Do it to your own docs</h2>
+  <p>It works on any project that keeps its writing in Markdown files with git. You get the same table, and a list of the lines to read first.</p>
+  <pre>python -m tide.lives path/to/your/repo --csv check.csv</pre>
+</section>
+</main>
+
+<footer class="end"><div class="in">
+  <h2>Good to know</h2>
+  <ul>
+    <li>It’s one handbook, the one the US government’s tech team kept from October 2016 to June 2026. Yours will be different.</li>
+    <li>A line that changed wasn’t always wrong, and a line that stayed isn’t always right. All I can see is whether somebody touched it.</li>
+    <li>Knowing what’s in a sentence tells you about lots of them, not about one. Guessing which of two lines would change next, it was right @@KINDLOW@@ to @@KINDHIGH@@ of the time, and a coin gets 0.50.</li>
+    <li>Chat channels went in big clear-outs. 148 of the 659 went in the same month, December 2022.</li>
+    <li>A sentence with two things in it, like a date and a price, counts as the first one. A comma or a capital letter doesn’t count as a change.</li>
+    <li>I left out headings, tables, code, and anything under five words. Lines with somebody’s email or name tag aren’t shown.</li>
+  </ul>
+  <p>The handbook is the <a href="https://github.com/18F/handbook">TTS Handbook</a>, which is in the public domain. This isn’t an official page of theirs.</p>
+</div></footer>
+<script type="application/json" id="data">@@DATA@@</script>
+<script type="module">
+@@CODE@@
+</script>
+</body>
+</html>

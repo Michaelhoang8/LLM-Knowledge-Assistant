@@ -10,6 +10,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements-dev.txt
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
       - run: python -m pytest -q tests
       - run: python scripts/evaluate.py
   web:
@@ -22,3 +24,11 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
+      - run: node --test tide/*.test.mjs
+        working-directory: .
+      - name: Use it in a real browser
+        working-directory: .
+        run: |
+          pip install -q playwright pillow && playwright install --with-deps chromium
+          python -m http.server 8000 -d frontend/dist > /dev/null 2>&1 & echo $! > /tmp/pid
+          sleep 1; python scripts/browser_check.py http://localhost:8000/; kill "$(cat /tmp/pid)"
